@@ -76,4 +76,4 @@ Under normal operation the server receives ciphertext and outer metadata, while 
 Treat transfer links as bearer credentials for the encrypted envelopes. A party with a copy can attempt offline passphrase guesses. The design assumes trusted sender and recipient devices and genuine client code. A compromised device or malicious page script can access plaintext or passphrases. Expiry limits access through the service. Copies already downloaded remain with whoever saved them.
 The cascade, framing and browser integration need independent security review. The README describes the implementation and its trust assumptions.
 	Licence
-The project licence will be added before publication. Redistributed dependencies and the wordlist retain their applicable licence notices.
+This project is licensed under the MIT License. Redistributed dependencies and the wordlist retain their applicable licence notices.
