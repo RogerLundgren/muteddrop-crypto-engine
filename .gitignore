@@ -1,0 +1,59 @@
+# Environment files and local credentials
+.env
+.env.*
+.envrc
+.npmrc
+.netrc
+.aws/
+.ssh/
+credentials.json
+credentials.local.*
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local databases and operational logs
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+logs/
+*.log
+
+# Installed dependencies, build output and test artefacts
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+test-results/
+playwright-report/
+
+# Local deployment configuration and production-only tooling
+/deploy/
+/muteddrop-deploy/
+/production/
+/wp-content/
+/backups/
+nginx.conf
+muteddrop.conf
+transfer-stats.mjs
+usage-alert.mjs
+muteddrop-stats-dashboard.mjs
+install-muteddrop-usage-alert.sh
+install-muteddrop-usage-email.sh
+*.before-*
+
+# Release bundles and local editor files
+*.zip
+*.tgz
+*.tar.gz
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
